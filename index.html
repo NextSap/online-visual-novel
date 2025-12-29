@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="js/SpriteManager.js" defer></script>
+    <script src="js/GameManager.js" defer></script>
+    <script src="js/auth.js" defer></script>
+    <script src="js/game.js" defer></script>
+    <script src="js/utils.js" defer></script>
+    <script src="js/save.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Online visual novel - Katawa Shoujo</title>
+</head>
+<body>
+<!-- Authentication screen -->
+<div id="authentication-screen">
+    <h1>Katawa Shoujo</h1>
+    <form id="auth-form">
+        <label for="username">Email</label>
+        <input type="text" id="username" placeholder="Enter your email" required>
+        <p id="username-errors"></p>
+        <label for="password">Password</label>
+        <input type="password" id="password" placeholder="Enter your password" required>
+        <p id="password-errors"></p>
+        <button id="login-button">Login</button>
+    </form>
+</div>
+
+<!-- Game screen -->
+<div id="game-screen">
+    <div id="game-container">
+        <div id="background">
+            <p id="letter"></p>
+        </div>
+        <div id="text-container">
+            <div id="character-division">
+                <p id="character"></p>
+            </div>
+            <div id="text-background">
+                <p id="text"></p>
+                <div id="loader"></div>
+            </div>
+        </div>
+    </div>
+    <div id="button-container">
+        <button id="logout-button" type="button">LOGOUT</button>
+        <button id="show-hide" type="button">HIDE</button>
+        <button id="restart" type="button">RESTART</button>
+        <button id="create-save-button" type="button">CREATE SAVE</button>
+        <div id="create-save-container">
+            <label>
+                <input id="save-name-input" placeholder="save name (optional)"/>
+            </label>
+            <button id="save-button">save</button>
+        </div>
+        <button id="load-save-button" type="button">LOAD SAVE</button>
+        <div id="load-save-container"></div>
+    </div>
+</div>
+</body>
+</html>
